@@ -1,0 +1,19 @@
+# build folders (CLion / CMake)
+cmake-build-*/
+build/
+.idea/
+
+# compiled programs
+sat
+test_encoder
+test_solver
+bench
+*.o
+
+# generated output
+*.dot
+*.cnf
+results/cnf/
+figures/
+*.png
+.DS_Store
